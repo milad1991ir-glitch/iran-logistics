@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101d35">
+<meta name="description" content="خدمات حمل بار جاده‌ای و بین‌شهری در سراسر ایران">
+<title>شرکت حمل‌ونقل | حمل بار در سراسر ایران</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ font-family:Tahoma,Arial,sans-serif;
+ background:#f5f7fb;
+ color:#17243b;
+ line-height:2
+}
+header{
+ background:#101d35;color:white;
+ padding:15px 6%;
+ display:flex;justify-content:space-between;
+ align-items:center;flex-wrap:wrap;gap:12px
+}
+.logo{font-size:20px;font-weight:bold;color:#ffab38}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:13px}
+.hero{
+ background:linear-gradient(130deg,#101d35,#244c78);
+ color:white;text-align:center;padding:75px 7%
+}
+.hero h1{font-size:29px;margin-bottom:15px}
+.hero p{color:#dce7f5;margin-bottom:25px}
+.btn{
+ display:inline-block;background:#ffab38;
+ color:#15243b;padding:10px 24px;
+ border:0;border-radius:7px;
+ text-decoration:none;font-weight:bold;
+ cursor:pointer;font-family:inherit
+}
+section{padding:48px 7%}
+.heading{text-align:center;font-size:24px;margin-bottom:25px}
+.services{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:17px
+}
+.card{
+ background:white;padding:22px;border-radius:12px;
+ box-shadow:0 4px 15px #0000000b;text-align:center
+}
+.card .symbol{font-size:36px}
+.card h3{color:#18375d;margin:8px 0}
+.about{background:#eaf0f8;text-align:center}
+.about p{max-width:700px;margin:auto}
+.routes{
+ display:flex;flex-wrap:wrap;justify-content:center;gap:12px
+}
+.routes span{
+ background:white;padding:12px 20px;
+ border-radius:8px;border:1px solid #dce3ed
+}
+.order{background:white}
+form{max-width:550px;margin:auto}
+label{display:block;font-weight:bold;margin-top:12px}
+input,select,textarea{
+ width:100%;padding:12px;margin-top:5px;
+ border:1px solid #cbd4e0;border-radius:7px;
+ font-family:inherit;font-size:14px;background:white
+}
+form button{width:100%;margin-top:20px;font-size:15px}
+.note{font-size:12px;color:#777;margin-top:12px;text-align:center}
+.contact{text-align:center;background:#eaf0f8}
+footer{
+ background:#101d35;color:white;text-align:center;
+ padding:25px;font-size:13px
+}
+@media(max-width:600px){
+ header{justify-content:center}
+ nav{justify-content:center}
+ .hero{padding:55px 6%}
+ .hero h1{font-size:23px}
+ section{padding:38px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">🚛 شرکت حمل‌ونقل</div>
+ <nav>
+  <a href="#home">خانه</a>
+  <a href="#services">خدمات</a>
+  <a href="#about">درباره ما</a>
+  <a href="#routes">مسیرها</a>
+  <a href="#order">درخواست حمل</a>
+  <a href="#contact">تماس</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <h1>حمل بار مطمئن در سراسر ایران</h1>
+ <p>خدمات حمل‌ونقل جاده‌ای و بین‌شهری برای انواع بار و محموله</p>
+ <a href="#order" class="btn">درخواست حمل بار</a>
+</section>
+
+<section id="services">
+ <h2 class="heading">خدمات حمل‌ونقل ما</h2>
+ <div class="services">
+  <div class="card">
+   <div class="symbol">🚛</div>
+   <h3>حمل بار جاده‌ای</h3>
+   <p>انتقال انواع محموله در مسیرهای جاده‌ای کشور.</p>
+  </div>
+  <div class="card">
+   <div class="symbol">📦</div>
+   <h3>حمل بار بین‌شهری</h3>
+   <p>حمل محموله بین شهرهای مختلف ایران.</p>
+  </div>
+  <div class="card">
+   <div class="symbol">🏭</div>
+   <h3>بار صنعتی و تجاری</h3>
+   <p>پذیرش درخواست حمل انواع بار صنعتی و تجاری.</p>
+  </div>
+  <div class="card">
+   <div class="symbol">🛣️</div>
+   <h3>پوشش سراسری</h3>
+   <p>امکان ثبت درخواست حمل از سراسر ایران.</p>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <h2 class="heading">درباره شرکت</h2>
+ <p>
+  ما در زمینه حمل‌ونقل جاده‌ای و بین‌شهری فعالیت می‌کنیم.
+  هدف این وب‌سایت معرفی خدمات حمل بار و فراهم کردن
+  راهی ساده برای ارتباط مشتریان با شرکت است.
+  اطلاعات رسمی و سوابق شرکت پس از تکمیل مشخصات اضافه می‌شود.
+ </p>
+</section>
+
+<section id="routes">
+ <h2 class="heading">خدمات در مسیرهای سراسر کشور</h2>
+ <div class="routes">
+  <span>تهران</span>
+  <span>اصفهان</span>
+  <span>مشهد</span>
+  <span>شیراز</span>
+  <span>تبریز</span>
+  <span>اهواز</span>
+  <span>رشت</span>
+  <span>سایر شهرها</span>
+ </div>
+</section>
+
+<section class="order" id="order">
+ <h2 class="heading">درخواست حمل بار</h2>
+ <form id="orderForm">
+  <label for="name">نام و نام خانوادگی</label>
+  <input id="name" required placeholder="نام شما">
+
+  <label for="phone">شماره تماس</label>
+  <input id="phone" type="tel" required placeholder="شماره تماس">
+
+  <label for="origin">شهر مبدأ</label>
+  <input id="origin" required placeholder="مثلاً تهران">
+
+  <label for="destination">شهر مقصد</label>
+  <input id="destination" required placeholder="مثلاً اصفهان">
+
+  <label for="cargo">نوع محموله</label>
+  <select id="cargo" required>
+   <option value="">انتخاب نوع بار</option>
+   <option>بار تجاری</option>
+   <option>بار صنعتی</option>
+   <option>بار ساختمانی</option>
+   <option>بار عمومی</option>
+   <option>سایر محموله‌ها</option>
+  </select>
+
+  <label for="details">توضیحات</label>
+  <textarea id="details" rows="3" placeholder="وزن، ابعاد و توضیحات بار"></textarea>
+
+  <button class="btn" type="submit">بررسی درخواست</button>
+  <p class="note">این فرم در نسخه فعلی آزمایشی است و سفارش را به سرور ارسال نمی‌کند.</p>
+  <p id="result" class="note"></p>
+ </form>
+</section>
+
+<section class="contact" id="contact">
+ <h2 class="heading">ارتباط با شرکت</h2>
+ <p>برای دریافت اطلاعات خدمات و هماهنگی حمل بار، با شرکت تماس بگیرید.</p>
+ <p>شماره تماس: پس از دریافت شماره رسمی شرکت درج می‌شود.</p>
+ <p>نشانی: پس از دریافت نشانی رسمی شرکت درج می‌شود.</p>
+</section>
+</main>
+
+<footer>
+ <p>وب‌سایت شرکت حمل‌ونقل جاده‌ای</p>
+ <p>حمل بار بین‌شهری در سراسر ایران</p>
+</footer>
+
+<script>
+document.getElementById("orderForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ document.getElementById("result").textContent=
+ "اطلاعات فرم بررسی شد؛ این نسخه هنوز سفارش را ارسال نمی‌کند.";
+});
+</script>
+
+</body>
+</html>
